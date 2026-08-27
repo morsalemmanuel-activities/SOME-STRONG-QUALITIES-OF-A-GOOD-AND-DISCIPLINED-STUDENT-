@@ -1,2 +1,2 @@
-# SOME-STRONG-QUALITIES-OF-A-GOOD-AND-DISCIPLINED-STUDENT-
-A good and disciplined student is not defined only by high marks. True success comes from discipline, commitment, responsibility, and a strong desire to learn and grow: ### Qualities of a Good and Disciplined Student  1. Punctuality 2. Time management 3. Active participation 4. Good behavior  5. Following school rules 6. Teamwork 7,  Respectful.
+# SOME-STRONG-QUALITIES-OF-A-GOOD-AND-DISCIPLINED-STUDENT.
+A good and disciplined student is not defined only by high marks. True success comes from discipline, commitment, responsibility, and a strong desire to learn and grow: Qualities of a Good and Disciplined Student  1. Punctuality 2. Time management 3. Active participation 4. Good behavior  5. Following school rules 6. Teamwork 7,  Respectful.
